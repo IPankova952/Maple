@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Maple — щоденник стану</title>
+  <meta name="description" content="Щоденник психологічного стану: щоденні чек-іни, перевірені методики оцінки, аналіз і поради.">
+  <meta name="theme-color" content="#3f7d6e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">🍁</span> Maple</div>
+    <button class="icon-btn" data-go="sos" aria-label="Термінова допомога" title="Термінова допомога">SOS</button>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Основна навігація">
+    <a href="#/home" data-tab="home"><span>🏠</span>Сьогодні</a>
+    <a href="#/tests" data-tab="tests"><span>📋</span>Тести</a>
+    <a href="#/stats" data-tab="stats"><span>📈</span>Аналіз</a>
+    <a href="#/tips" data-tab="tips"><span>💡</span>Поради</a>
+    <a href="#/tools" data-tab="tools"><span>🧰</span>Інструменти</a>
+  </nav>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
